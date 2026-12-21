@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pocket Tube</title>
+<title>PocketTube</title>
 <style>
   :root {
     --bg: #0f0f0f;
@@ -189,7 +189,7 @@
 </head>
 <body>
 <header>
-  <button class="logo" id="logo" title="Click to choose MP4 files"><i></i>Pocket Tube</button>
+  <button class="logo" id="logo" title="Click to choose MP4 files"><i></i>PocketTube</button>
   <input id="file" type="file" accept="video/mp4,video/*,.srt,.vtt" multiple hidden>
   <input id="srtFile" type="file" accept=".srt,.vtt" hidden>
 </header>
@@ -565,7 +565,7 @@
     var name = files[index].name.replace(/\.[^.]+$/, '');
     $('title').textContent = name;
     updateCount();
-    document.title = name + ' – Pocket Tube';
+    document.title = name + ' – PocketTube';
     setUrlName(files[index].name);
     lastItem.set(files[index].fh || NOFH, files[index]);
     renderList();
@@ -974,7 +974,7 @@
     $('plCount').textContent = '';
     $('title').textContent = 'Choose a video to start';
     $('count').textContent = '';
-    document.title = 'Pocket Tube';
+    document.title = 'PocketTube';
     setEmpty('No video selected', 'Click here to choose MP4 files, or drag and drop them onto this page.');
     try { history.replaceState(null, '', location.pathname); } catch (e) {}
     if (keepFolders !== true) saveHandles().catch(function () {});
